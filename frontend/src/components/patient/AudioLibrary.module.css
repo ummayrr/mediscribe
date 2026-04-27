@@ -1,0 +1,32 @@
+.page {}
+.skeletons { display: flex; flex-direction: column; gap: var(--space-4); }
+.skeletonItem { height: 160px; }
+
+.list { display: flex; flex-direction: column; gap: var(--space-5); }
+
+.audioCard {
+  background: var(--color-surface-1);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  transition: border-color var(--duration-base);
+}
+.audioCard:hover { border-color: var(--color-role-doctor); }
+
+.cardTop { display: flex; align-items: flex-start; justify-content: space-between; }
+.cardTitle { font-family: var(--font-display); font-size: 1.1rem; color: var(--color-text-primary); }
+.cardDate  { font-size: 0.78rem; color: var(--color-text-secondary); margin-top: 2px; }
+.volIcon   { color: var(--color-text-muted); margin-top: 4px; }
+
+.urduPreview {
+  padding: var(--space-4);
+  background: var(--color-surface-2);
+  border-radius: var(--radius-md);
+  color: var(--color-text-secondary);
+  font-size: 1.05rem;
+  line-height: 2.2;
+  border-right: 3px solid var(--color-role-doctor);
+}

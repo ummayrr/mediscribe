@@ -1,0 +1,62 @@
+.page { display: flex; flex-direction: column; gap: var(--space-5); }
+
+.toolbar { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: var(--space-3); }
+.count   { font-size: 0.8rem; color: var(--color-text-secondary); }
+
+.sortBtns { display: flex; gap: var(--space-2); }
+.sortBtn {
+  padding: 6px 12px;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--color-border);
+  background: var(--color-surface-2);
+  color: var(--color-text-secondary);
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background var(--duration-fast), color var(--duration-fast);
+}
+.sortBtn.active { background: var(--color-role-caretaker-bg); color: var(--color-role-caretaker); border-color: rgba(168,85,247,0.3); }
+
+.skeletons { display: flex; flex-direction: column; gap: var(--space-2); }
+.skeletonRow { height: 48px; }
+
+.tableWrap { background: var(--color-surface-1); border: 1px solid var(--color-border); border-radius: var(--radius-lg); overflow: hidden; overflow-x: auto; }
+
+.tableHeader {
+  display: grid;
+  grid-template-columns: 2fr 1fr 2fr 1fr 1fr 1.2fr;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-5);
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-text-muted);
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-surface-2);
+}
+
+.tableRow {
+  display: grid;
+  grid-template-columns: 2fr 1fr 2fr 1fr 1fr 1.2fr;
+  gap: var(--space-3);
+  align-items: center;
+  padding: var(--space-3) var(--space-5);
+  font-size: 0.85rem;
+  color: var(--color-text-secondary);
+  border-bottom: 1px solid var(--color-border-muted);
+  transition: background var(--duration-fast);
+}
+.tableRow:hover   { background: var(--color-surface-2); }
+.tableRow:last-child { border-bottom: none; }
+
+.medName { font-weight: 600; color: var(--color-text-primary); }
+.rxRef   { color: var(--color-role-caretaker); font-weight: 600; }
+.dateCol { font-size: 0.78rem; }
+
+@media (max-width: 900px) {
+  .tableHeader, .tableRow { grid-template-columns: 2fr 1fr 2fr 1fr; }
+  .tableHeader > span:nth-child(5), .tableRow > span:nth-child(5),
+  .tableHeader > span:nth-child(6), .tableRow > span:nth-child(6) { display: none; }
+}

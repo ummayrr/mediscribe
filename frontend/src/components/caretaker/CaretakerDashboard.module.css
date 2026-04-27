@@ -1,0 +1,39 @@
+.page { display: flex; flex-direction: column; gap: var(--space-8); }
+.welcome {}
+.greeting { font-family: var(--font-display); font-size: 1.8rem; color: var(--color-text-primary); }
+.subGreeting { color: var(--color-text-secondary); font-size: 0.9rem; margin-top: 4px; }
+
+.statsGrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--space-4); }
+
+.statCard { display: flex; flex-direction: column; gap: var(--space-3); }
+.statCard-purple  { border-color: rgba(168,85,247,0.2); }
+.statCard-green   { border-color: rgba(34,197,94,0.2); }
+.statCard-warning { border-color: rgba(245,158,11,0.2); }
+.statCard-red     { border-color: rgba(239,68,68,0.2); }
+
+.statIcon { width: 40px; height: 40px; border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center; }
+.statIcon-purple  { background: var(--color-role-caretaker-bg); color: var(--color-role-caretaker); }
+.statIcon-green   { background: var(--color-role-patient-bg);   color: var(--color-role-patient); }
+.statIcon-warning { background: var(--color-warning-bg);        color: var(--color-warning); }
+.statIcon-red     { background: var(--color-error-bg);          color: var(--color-error); }
+
+.statNumber { font-family: var(--font-display); font-size: 2rem; color: var(--color-text-primary); }
+.statLabel  { font-size: 0.8rem; color: var(--color-text-secondary); font-weight: 500; }
+
+.section { display: flex; flex-direction: column; gap: var(--space-4); }
+.sectionTitle { font-weight: 700; color: var(--color-text-primary); display: flex; align-items: center; }
+
+.alertList { display: flex; flex-direction: column; gap: var(--space-3); }
+.alertCard { display: flex; align-items: center; justify-content: space-between; padding: var(--space-4) var(--space-5); cursor: pointer; }
+.alertLeft { display: flex; align-items: center; gap: var(--space-4); flex-wrap: wrap; }
+.alertId   { font-weight: 600; font-size: 0.875rem; }
+.alertDate { font-size: 0.78rem; color: var(--color-text-secondary); }
+.alertArrow { color: var(--color-text-muted); }
+
+.navCards { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--space-4); }
+.navCard { display: flex; align-items: center; gap: var(--space-4); cursor: pointer; }
+.navIcon { color: var(--color-role-caretaker); }
+.navCard span { flex: 1; font-weight: 600; }
+
+@media (max-width: 900px) { .statsGrid { grid-template-columns: repeat(2,1fr); } }
+@media (max-width: 560px) { .statsGrid { grid-template-columns: 1fr; } .navCards { grid-template-columns: 1fr; } }

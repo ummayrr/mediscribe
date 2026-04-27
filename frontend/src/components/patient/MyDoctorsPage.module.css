@@ -1,0 +1,38 @@
+.page { display: flex; flex-direction: column; gap: 24px; }
+.header { padding: 28px 32px; background: #FFFFFF; border: 1px solid #E2E8F0; }
+.tag { display: inline-flex; align-items: center; gap: 6px; font: 500 11px/1 'JetBrains Mono', monospace; letter-spacing: 0.14em; text-transform: uppercase; color: #64748B; margin-bottom: 8px; }
+.title { font-family: 'Instrument Serif', serif; font-style: italic; font-size: 28px; color: #0F172A; margin: 0 0 4px; }
+.subtitle { font-size: 14px; color: #64748B; margin: 0; }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; }
+
+.card { background: #FFFFFF; border: 1px solid #E2E8F0; padding: 24px; display: flex; flex-direction: column; gap: 12px; }
+.cardTop { display: flex; align-items: center; gap: 12px; }
+.avatar { width: 48px; height: 48px; background: #EFF6FF; color: #2563EB; display: flex; align-items: center; justify-content: center; font: 700 16px/1 'Manrope', sans-serif; flex-shrink: 0; }
+.info { flex: 1; }
+.name { font: 700 15px/1 'Manrope', sans-serif; color: #0F172A; margin-bottom: 4px; }
+.spec { font: 400 12px/1 'JetBrains Mono', monospace; letter-spacing: 0.06em; text-transform: uppercase; color: #2563EB; }
+.badge { min-width: 20px; height: 20px; padding: 0 5px; background: #2563EB; color: white; font: 700 11px/1 'Manrope', sans-serif; display: flex; align-items: center; justify-content: center; }
+.detail { font: 400 13px/1 'Manrope', sans-serif; color: #64748B; }
+.since { font: 400 11px/1 'JetBrains Mono', monospace; color: #94A3B8; }
+
+.actions { display: flex; gap: 10px; margin-top: 4px; }
+.msgBtn {
+  display: inline-flex; align-items: center; gap: 6px; padding: 9px 16px;
+  background: #EFF6FF; color: #2563EB; border: 1px solid #BFDBFE; cursor: pointer;
+  font: 600 13px/1 'Manrope', sans-serif; transition: background .2s;
+}
+.msgBtn:hover { background: #DBEAFE; }
+.rxBtn {
+  display: inline-flex; align-items: center; gap: 6px; padding: 9px 16px;
+  background: transparent; color: #334155; border: 1px solid #E2E8F0; cursor: pointer;
+  font: 600 13px/1 'Manrope', sans-serif; transition: border-color .2s, color .2s;
+}
+.rxBtn:hover { border-color: #2563EB; color: #2563EB; }
+
+.skeletonCard { height: 200px; background: linear-gradient(90deg,#F1F5F9 25%,#E2E8F0 50%,#F1F5F9 75%); background-size: 200% 100%; animation: shimmer 1.5s infinite; }
+@keyframes shimmer { 0%{background-position:200% 0} 100%{background-position:-200% 0} }
+
+.empty { display: flex; flex-direction: column; align-items: center; gap: 14px; padding: 60px 20px; text-align: center; }
+.emptyIcon { color: #CBD5E1; }
+.empty p { font-size: 14px; color: #64748B; margin: 0; }

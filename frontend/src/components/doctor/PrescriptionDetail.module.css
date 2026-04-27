@@ -1,0 +1,55 @@
+.page { display: flex; flex-direction: column; gap: var(--space-6); }
+
+.loadingWrap { display: flex; flex-direction: column; gap: var(--space-4); }
+.skeletonBlock { height: 120px; }
+
+.header { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: var(--space-3); }
+.headerRight { display: flex; align-items: center; gap: var(--space-3); flex-wrap: wrap; }
+.rxId { font-weight: 700; color: var(--color-text-primary); }
+.date { font-size: 0.8rem; color: var(--color-text-secondary); }
+
+.layout { display: grid; grid-template-columns: 2fr 3fr; gap: var(--space-6); align-items: start; }
+
+.imageCol { position: sticky; top: var(--space-4); }
+.prescriptionImg { width: 100%; border-radius: var(--radius-lg); object-fit: contain; background: var(--color-surface-2); }
+.noImage { padding: var(--space-8); text-align: center; color: var(--color-text-muted); background: var(--color-surface-2); border-radius: var(--radius-lg); }
+
+.contentCol { display: flex; flex-direction: column; gap: var(--space-4); }
+
+.section { display: flex; flex-direction: column; gap: var(--space-4); }
+.sectionHeader { display: flex; align-items: center; justify-content: space-between; }
+.sectionTitle { font-weight: 700; color: var(--color-text-primary); font-size: 0.95rem; }
+
+.rawText { color: var(--color-text-secondary); font-size: 0.875rem; line-height: 1.7; white-space: pre-wrap; }
+.urduText { font-size: 1.05rem; line-height: 2.4; color: var(--color-text-primary); }
+
+/* Medications table */
+.medTable { display: flex; flex-direction: column; gap: 2px; }
+.medHeader {
+  display: grid;
+  grid-template-columns: 2fr 1fr 2fr 1fr;
+  gap: var(--space-3);
+  padding: var(--space-2) var(--space-3);
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-text-muted);
+  border-bottom: 1px solid var(--color-border);
+}
+.medRow {
+  display: grid;
+  grid-template-columns: 2fr 1fr 2fr 1fr;
+  gap: var(--space-3);
+  align-items: center;
+  padding: var(--space-3);
+  border-radius: var(--radius-sm);
+  font-size: 0.85rem;
+  color: var(--color-text-secondary);
+  transition: background var(--duration-fast);
+}
+.medRow:hover { background: var(--color-surface-2); }
+.medName { font-weight: 600; color: var(--color-text-primary); }
+
+@media (max-width: 900px) { .layout { grid-template-columns: 1fr; } .imageCol { position: static; } }
+@media (max-width: 600px) { .medHeader, .medRow { grid-template-columns: 2fr 1fr 1fr; } .medRow > span:nth-child(3) { display: none; } .medHeader > span:nth-child(3) { display: none; } }

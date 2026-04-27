@@ -1,0 +1,7 @@
+# Frontend build context .dockerignore
+node_modules/
+build/
+.env
+.env.*
+*.md
+.git

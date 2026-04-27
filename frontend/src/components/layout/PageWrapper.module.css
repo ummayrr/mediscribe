@@ -1,0 +1,10 @@
+.wrapper {
+  flex: 1;
+  overflow-y: auto;
+  padding: var(--space-6) var(--space-8);
+  height: 100%;
+}
+
+@media (max-width: 768px) {
+  .wrapper { padding: var(--space-4); }
+}

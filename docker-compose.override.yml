@@ -1,0 +1,62 @@
+# Development override — loaded automatically by Docker Compose (docker compose up --build)
+# Hot reload: watchmedo restarts Flask on .py changes; CRA dev server handles frontend HMR.
+#
+# Production (no hot reload, static nginx):
+#   docker compose -f docker-compose.yml up --build
+
+services:
+
+  # ── Flask backend: live-reload on Python file changes ──────────────────────
+  backend:
+    volumes:
+      # Mount source so Werkzeug reloader picks up file changes immediately
+      - ./backend:/app
+      # Keep named volumes for user data so they don't get overridden
+      - uploads_data:/app/uploads
+      - audio_data:/app/audio_outputs
+      - reports_data:/app/reports
+    environment:
+      FLASK_DEBUG: "true"
+      FLASK_HOST:  "0.0.0.0"
+    command: >
+      sh -c "echo '========================================' &&
+      echo '  MediScribe Backend  [DEV / hot-reload]'        &&
+      echo '  Internal: http://backend:5000'                  &&
+      echo '  Public API: http://localhost/api'               &&
+      echo '========================================' &&
+      watchmedo auto-restart
+        --directory=/app
+        --pattern='*.py'
+        --recursive
+        --signal=SIGTERM
+        --
+        python -u app.py"
+
+  # ── React frontend: CRA dev server with HMR ────────────────────────────────
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile.dev
+    environment:
+      # Bind CRA dev server to the same port nginx uses in production
+      HOST: "0.0.0.0"
+      PORT: "80"
+      # Polling required for Windows/WSL2 bind mounts (inotify doesn't cross vmmem)
+      CHOKIDAR_USEPOLLING: "true"
+      WATCHPACK_POLLING: "true"
+      # Tell webpack-dev-server which port the browser will use for HMR websocket
+      WDS_SOCKET_PORT: "80"
+      # Point the CRA proxy to the backend container (not localhost)
+      REACT_APP_BACKEND_URL: "http://backend:5000"
+      CI: "false"
+    volumes:
+      - ./frontend/src:/app/src
+      - ./frontend/public:/app/public
+      # Prevent the host mount from shadowing the container's node_modules
+      - /app/node_modules
+    command: >
+      sh -c "echo '========================================'  &&
+      echo '  MediScribe Frontend [DEV / HMR]'               &&
+      echo '  Open: http://localhost:${APP_PORT:-80}'         &&
+      echo '========================================'         &&
+      npm start"

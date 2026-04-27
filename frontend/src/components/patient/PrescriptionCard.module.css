@@ -1,0 +1,43 @@
+.page { display: flex; flex-direction: column; gap: var(--space-5); max-width: 700px; }
+
+.loadingWrap { display: flex; flex-direction: column; gap: var(--space-4); }
+.skeleton    { height: 120px; }
+
+.header { display: flex; align-items: flex-start; justify-content: space-between; flex-wrap: wrap; gap: var(--space-3); }
+.title  { font-family: var(--font-display); font-size: 1.6rem; color: var(--color-text-primary); }
+.meta   { display: flex; align-items: center; gap: var(--space-3); flex-wrap: wrap; }
+.date   { font-size: 0.8rem; color: var(--color-text-secondary); }
+
+.audioSection { display: flex; flex-direction: column; gap: var(--space-4); border-color: rgba(34,197,94,0.25); }
+.sectionTitle { font-weight: 700; color: var(--color-text-primary); margin-bottom: var(--space-1); }
+
+.imageSection { display: flex; flex-direction: column; gap: var(--space-4); }
+.prescriptionImg { width: 100%; border-radius: var(--radius-md); object-fit: contain; background: var(--color-surface-2); max-height: 480px; }
+
+.urduSection { display: flex; flex-direction: column; gap: var(--space-4); }
+.urduText { font-size: 1.1rem; line-height: 2.4; color: var(--color-text-primary); }
+
+.rawSection {}
+.collapseTrigger {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: transparent;
+  border: none;
+  color: var(--color-text-secondary);
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0;
+}
+.collapseTrigger:hover { color: var(--color-text-primary); }
+
+.rawText {
+  margin-top: var(--space-4);
+  color: var(--color-text-secondary);
+  font-size: 0.875rem;
+  line-height: 1.7;
+  white-space: pre-wrap;
+}

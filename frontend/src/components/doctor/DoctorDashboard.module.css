@@ -1,0 +1,154 @@
+.page { display: flex; flex-direction: column; gap: 28px; }
+
+.welcome {
+  display: flex; align-items: flex-start; justify-content: space-between; gap: 24px;
+  padding: 28px 32px;
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+}
+.tag {
+  display: inline-flex; align-items: center; gap: 6px;
+  font: 500 11px/1 "JetBrains Mono", monospace;
+  letter-spacing: 0.14em; text-transform: uppercase;
+  color: #64748B; margin-bottom: 8px;
+}
+.greeting {
+  font-family: "Instrument Serif", serif;
+  font-style: italic; font-size: 28px;
+  color: #0F172A; margin: 0 0 4px;
+}
+.subGreeting { font-size: 14px; color: #64748B; margin: 0; }
+.welcomeActions { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
+
+.primaryBtn {
+  display: inline-flex; align-items: center; gap: 7px;
+  padding: 10px 20px;
+  background: #0F172A; color: white;
+  border: none; cursor: pointer;
+  font: 600 13px/1 "Manrope", sans-serif;
+  transition: background .2s ease;
+}
+.primaryBtn:hover { background: #2563EB; }
+
+.ghostBtn {
+  display: inline-flex; align-items: center; gap: 7px;
+  padding: 10px 20px;
+  background: transparent; color: #334155;
+  border: 1px solid #E2E8F0; cursor: pointer;
+  font: 600 13px/1 "Manrope", sans-serif;
+  transition: border-color .2s ease, color .2s ease;
+}
+.ghostBtn:hover { border-color: #2563EB; color: #2563EB; }
+
+/* Stats */
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+.statCard {
+  padding: 24px;
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  display: flex; flex-direction: column; gap: 4px;
+}
+.stat-blue   { border-top: 3px solid #2563EB; }
+.stat-teal   { border-top: 3px solid #14B8A6; }
+.stat-violet { border-top: 3px solid #8B5CF6; }
+.stat-amber  { border-top: 3px solid #F59E0B; }
+.statTop { margin-bottom: 12px; }
+.statIcon {
+  width: 38px; height: 38px;
+  display: flex; align-items: center; justify-content: center;
+}
+.icon-blue   { background: #EFF6FF; color: #2563EB; }
+.icon-teal   { background: #F0FDFA; color: #14B8A6; }
+.icon-violet { background: #F5F3FF; color: #8B5CF6; }
+.icon-amber  { background: #FFFBEB; color: #F59E0B; }
+.statNumber { font-family: "Manrope", sans-serif; font-weight: 800; font-size: 32px; color: #0F172A; }
+.statLabel  { font: 500 12px/1 "JetBrains Mono", monospace; letter-spacing: 0.06em; text-transform: uppercase; color: #64748B; }
+
+/* Two cols */
+.twoCols { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+
+/* Sections */
+.section { background: #FFFFFF; border: 1px solid #E2E8F0; padding: 24px; }
+.sectionHeader { display: flex; align-items: center; justify-content: space-between; margin-bottom: 20px; }
+.sectionTitle { font: 700 15px/1 "Manrope", sans-serif; color: #0F172A; margin: 0; }
+.linkBtn {
+  display: inline-flex; align-items: center; gap: 4px;
+  font: 600 12px/1 "Manrope", sans-serif; color: #2563EB;
+  background: none; border: none; cursor: pointer;
+  transition: opacity .2s; padding: 0;
+}
+.linkBtn:hover { opacity: .75; }
+
+/* Patients */
+.patientList { display: flex; flex-direction: column; }
+.patientRow {
+  display: flex; align-items: center; gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid #F1F5F9;
+  cursor: pointer;
+  transition: background .15s ease;
+  border-radius: 0;
+}
+.patientRow:last-child { border-bottom: none; }
+.patientRow:hover { background: #F8FAFC; margin: 0 -12px; padding: 12px; }
+.patientAvatar {
+  width: 36px; height: 36px;
+  background: #EFF6FF; color: #2563EB;
+  display: flex; align-items: center; justify-content: center;
+  font: 700 13px/1 "Manrope", sans-serif;
+  flex-shrink: 0;
+}
+.patientInfo { flex: 1; display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.patientName { font: 600 13.5px/1 "Manrope", sans-serif; color: #0F172A; }
+.patientMeta { font: 400 12px/1 "Manrope", sans-serif; color: #64748B; }
+.unreadBadge {
+  min-width: 20px; height: 20px; padding: 0 5px;
+  background: #2563EB; color: white;
+  font: 700 11px/1 "Manrope", sans-serif;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.rowArrow { color: #94A3B8; flex-shrink: 0; }
+
+/* Recent prescriptions */
+.recentList { display: flex; flex-direction: column; }
+.recentRow {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 12px 0; border-bottom: 1px solid #F1F5F9; cursor: pointer;
+  transition: background .15s ease;
+}
+.recentRow:last-child { border-bottom: none; }
+.recentRow:hover { background: #F8FAFC; margin: 0 -12px; padding: 12px; }
+.recentLeft { display: flex; align-items: center; gap: 10px; }
+.thumbPlaceholder {
+  width: 36px; height: 36px; background: #F1F5F9; color: #64748B;
+  display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+}
+.rxId { font: 600 13px/1 "Manrope", sans-serif; color: #0F172A; }
+.rxDate { font: 400 12px/1 "Manrope", sans-serif; color: #64748B; margin-top: 3px; }
+
+/* Empty */
+.empty { display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 40px 20px; text-align: center; }
+.emptyIcon { color: #CBD5E1; }
+.empty p { font-size: 13px; color: #64748B; margin: 0; }
+
+/* Skeletons */
+.skeletonList { display: flex; flex-direction: column; gap: 12px; }
+.skeletonRow {
+  height: 48px; background: linear-gradient(90deg, #F1F5F9 25%, #E2E8F0 50%, #F1F5F9 75%);
+  background-size: 200% 100%; animation: shimmer 1.5s infinite;
+}
+@keyframes shimmer { 0% { background-position: 200% 0; } 100% { background-position: -200% 0; } }
+
+@media (max-width: 1024px) {
+  .statsGrid { grid-template-columns: repeat(2, 1fr); }
+  .twoCols { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  .statsGrid { grid-template-columns: 1fr 1fr; }
+  .welcome { flex-direction: column; }
+}

@@ -1,0 +1,61 @@
+.page { display: flex; flex-direction: column; }
+
+.skeletons { display: flex; flex-direction: column; gap: var(--space-4); }
+.skeletonItem { height: 180px; }
+
+.timeline { display: flex; flex-direction: column; }
+
+.timelineItem { display: flex; gap: var(--space-5); }
+
+.timelineNode { display: flex; flex-direction: column; align-items: center; padding-top: 4px; flex-shrink: 0; }
+.nodeDot {
+  width: 12px; height: 12px;
+  border-radius: 50%;
+  background: var(--color-role-patient);
+  border: 2px solid var(--color-bg-primary);
+  box-shadow: 0 0 0 2px var(--color-role-patient);
+  flex-shrink: 0;
+}
+.nodeLine {
+  width: 2px;
+  flex: 1;
+  background: var(--color-border);
+  margin-top: 4px;
+  min-height: 24px;
+}
+
+.timelineContent { flex: 1; padding-bottom: var(--space-6); }
+
+.timelineDate {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-role-patient);
+  margin-bottom: var(--space-3);
+}
+
+.rxCard {
+  background: var(--color-surface-1);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  transition: border-color var(--duration-base), box-shadow var(--duration-base);
+}
+.rxCard:hover { border-color: var(--color-role-patient); box-shadow: var(--shadow-role-patient); }
+
+.rxCardHeader { display: flex; align-items: center; justify-content: space-between; }
+.rxCardTitle { font-family: var(--font-display); font-size: 1.1rem; color: var(--color-text-primary); }
+.rxTime { font-size: 0.78rem; color: var(--color-text-secondary); }
+
+.urduSnippet {
+  color: var(--color-text-secondary);
+  font-size: 0.95rem;
+  padding: var(--space-3);
+  background: var(--color-surface-2);
+  border-radius: var(--radius-md);
+}

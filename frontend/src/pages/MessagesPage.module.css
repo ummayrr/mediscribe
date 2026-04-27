@@ -1,0 +1,13 @@
+.page {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  height: calc(100vh - 60px - 64px); /* full minus topbar and some padding */
+  border: 1px solid #E2E8F0;
+  overflow: hidden;
+}
+.sidebar { overflow-y: auto; }
+.main { overflow: hidden; display: flex; flex-direction: column; }
+
+@media (max-width: 768px) {
+  .page { grid-template-columns: 1fr; grid-template-rows: auto 1fr; height: auto; min-height: calc(100vh - 120px); }
+}

@@ -1,0 +1,11 @@
+.card {
+  background: var(--color-surface-1);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-6);
+}
+
+.hoverable { transition: box-shadow var(--duration-base), border-color var(--duration-base); }
+.hoverable:hover { box-shadow: var(--shadow-md); border-color: var(--color-surface-hover); }
+
+.clickable { cursor: pointer; }

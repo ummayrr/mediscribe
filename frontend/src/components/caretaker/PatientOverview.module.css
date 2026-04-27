@@ -1,0 +1,15 @@
+.page { display: flex; flex-direction: column; gap: var(--space-5); }
+.count { font-size: 0.8rem; color: var(--color-text-secondary); font-weight: 500; }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: var(--space-4); }
+.skeletonCard { height: 220px; }
+
+.card { padding: 0; overflow: hidden; cursor: pointer; }
+.cardImg { width: 100%; height: 120px; object-fit: cover; display: block; }
+.cardImgPlaceholder { width: 100%; height: 120px; background: var(--color-surface-2); display: flex; align-items: center; justify-content: center; color: var(--color-text-muted); }
+
+.cardBody { padding: var(--space-4); display: flex; flex-direction: column; gap: var(--space-2); }
+.cardHeader { display: flex; align-items: center; justify-content: space-between; }
+.cardId   { font-weight: 700; color: var(--color-text-primary); }
+.cardDate { font-size: 0.75rem; color: var(--color-text-secondary); }
+.medCount { font-size: 0.75rem; color: var(--color-role-caretaker); font-weight: 600; }

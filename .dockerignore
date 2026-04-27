@@ -1,0 +1,12 @@
+# Root-level .dockerignore (backend build context)
+frontend/
+*.md
+.env
+.env.*
+.git
+.gitignore
+__pycache__
+*.pyc
+*.pyo
+backend/__pycache__
+backend/*.pyc

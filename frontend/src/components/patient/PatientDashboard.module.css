@@ -1,0 +1,90 @@
+.page { display: flex; flex-direction: column; gap: 24px; }
+
+.welcome {
+  display: flex; align-items: flex-start; justify-content: space-between; gap: 24px;
+  padding: 28px 32px; background: #FFFFFF; border: 1px solid #E2E8F0;
+}
+.tag {
+  display: inline-flex; align-items: center; gap: 6px;
+  font: 500 11px/1 "JetBrains Mono", monospace; letter-spacing: 0.14em; text-transform: uppercase;
+  color: #64748B; margin-bottom: 8px;
+}
+.greeting { font-family: "Instrument Serif", serif; font-style: italic; font-size: 28px; color: #0F172A; margin: 0 0 4px; }
+.sub { font-size: 14px; color: #64748B; margin: 0; }
+.welcomeActions { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
+
+.primaryBtn {
+  display: inline-flex; align-items: center; gap: 7px; padding: 10px 20px;
+  background: #0F172A; color: white; border: none; cursor: pointer;
+  font: 600 13px/1 "Manrope", sans-serif; transition: background .2s;
+}
+.primaryBtn:hover { background: #2563EB; }
+.ghostBtn {
+  display: inline-flex; align-items: center; gap: 7px; padding: 10px 20px;
+  background: transparent; color: #334155; border: 1px solid #E2E8F0; cursor: pointer;
+  font: 600 13px/1 "Manrope", sans-serif; transition: border-color .2s, color .2s;
+  position: relative;
+}
+.ghostBtn:hover { border-color: #2563EB; color: #2563EB; }
+.msgBadge {
+  min-width: 18px; height: 18px; padding: 0 4px; background: #EF4444; color: white;
+  font: 700 10px/1 "Manrope", sans-serif; display: flex; align-items: center; justify-content: center;
+}
+
+.statsGrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.statCard { padding: 24px; background: #FFFFFF; border: 1px solid #E2E8F0; display: flex; flex-direction: column; gap: 4px; }
+.stat-blue   { border-top: 3px solid #2563EB; }
+.stat-teal   { border-top: 3px solid #14B8A6; }
+.stat-amber  { border-top: 3px solid #F59E0B; }
+.statTop { margin-bottom: 12px; }
+.statIcon { width: 38px; height: 38px; display: flex; align-items: center; justify-content: center; }
+.icon-blue   { background: #EFF6FF; color: #2563EB; }
+.icon-teal   { background: #F0FDFA; color: #14B8A6; }
+.icon-amber  { background: #FFFBEB; color: #F59E0B; }
+.statNumber { font: 800 32px/1 "Manrope", sans-serif; color: #0F172A; }
+.statLabel  { font: 500 12px/1 "JetBrains Mono", monospace; letter-spacing: 0.06em; text-transform: uppercase; color: #64748B; }
+
+.twoCols { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.section { background: #FFFFFF; border: 1px solid #E2E8F0; padding: 24px; }
+.sectionHeader { display: flex; align-items: center; justify-content: space-between; margin-bottom: 18px; }
+.sectionTitle { font: 700 15px/1 "Manrope", sans-serif; color: #0F172A; margin: 0; }
+.linkBtn {
+  display: inline-flex; align-items: center; gap: 4px;
+  font: 600 12px/1 "Manrope", sans-serif; color: #2563EB;
+  background: none; border: none; cursor: pointer; padding: 0;
+}
+.linkBtn:hover { opacity: .75; }
+
+.doctorList { display: flex; flex-direction: column; }
+.doctorRow {
+  display: flex; align-items: center; gap: 12px; padding: 11px 0;
+  border-bottom: 1px solid #F1F5F9; cursor: pointer; transition: background .15s;
+}
+.doctorRow:last-child { border-bottom: none; }
+.doctorRow:hover { background: #F8FAFC; margin: 0 -12px; padding: 11px 12px; }
+.docAvatar { width: 36px; height: 36px; background: #EFF6FF; color: #2563EB; display: flex; align-items: center; justify-content: center; font: 700 13px/1 "Manrope", sans-serif; flex-shrink: 0; }
+.docInfo { flex: 1; display: flex; flex-direction: column; gap: 3px; }
+.docName { font: 600 13px/1 "Manrope", sans-serif; color: #0F172A; }
+.docSpec { font: 400 12px/1 "Manrope", sans-serif; color: #64748B; }
+.unreadBadge { min-width: 20px; height: 20px; padding: 0 5px; background: #2563EB; color: white; font: 700 11px/1 "Manrope", sans-serif; display: flex; align-items: center; justify-content: center; }
+.rowArrow { color: #94A3B8; flex-shrink: 0; }
+
+.rxCard { display: flex; flex-direction: column; gap: 10px; cursor: pointer; }
+.rxTop { display: flex; align-items: center; justify-content: space-between; }
+.rxId { font: 600 14px/1 "Manrope", sans-serif; color: #0F172A; }
+.rxDoctor { font: 400 13px/1 "Manrope", sans-serif; color: #64748B; }
+.rxMeds { display: flex; flex-wrap: wrap; gap: 6px; }
+.medBadge { padding: 4px 8px; background: #EFF6FF; color: #2563EB; font: 500 11px/1 "JetBrains Mono", monospace; letter-spacing: 0.04em; }
+.urduPreview { font-family: "Noto Nastaliq Urdu", serif; font-size: 14px; line-height: 1.8; color: #334155; direction: rtl; text-align: right; border-right: 3px solid #14B8A6; padding-right: 12px; }
+.rxDate { font: 400 11px/1 "JetBrains Mono", monospace; color: #94A3B8; }
+.viewBtn { display: inline-flex; align-items: center; gap: 5px; font: 600 12px/1 "Manrope", sans-serif; color: #2563EB; }
+
+.empty { display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 32px 16px; text-align: center; }
+.emptyIcon { color: #CBD5E1; }
+.empty p { font-size: 13px; color: #64748B; margin: 0; }
+
+.skeletonCard { height: 180px; background: linear-gradient(90deg,#F1F5F9 25%,#E2E8F0 50%,#F1F5F9 75%); background-size: 200% 100%; animation: shimmer 1.5s infinite; }
+@keyframes shimmer { 0%{background-position:200% 0} 100%{background-position:-200% 0} }
+
+@media (max-width: 1024px) { .statsGrid { grid-template-columns: 1fr 1fr 1fr; } .twoCols { grid-template-columns: 1fr; } }
+@media (max-width: 640px) { .welcome { flex-direction: column; } .statsGrid { grid-template-columns: 1fr 1fr; } }

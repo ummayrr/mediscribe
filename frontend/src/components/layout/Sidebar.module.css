@@ -1,0 +1,153 @@
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background: #FFFFFF;
+  border-right: 1px solid #E2E8F0;
+  overflow: hidden;
+  flex-shrink: 0;
+  position: relative;
+  z-index: 10;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 18px 16px;
+  border-bottom: 1px solid #E2E8F0;
+  min-height: 64px;
+}
+
+.brandMark {
+  width: 32px; height: 32px;
+  background: #0F172A;
+  color: #14B8A6;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+
+.brandName {
+  font-family: 'Manrope', sans-serif;
+  font-weight: 700;
+  font-size: 15px;
+  color: #0F172A;
+  white-space: nowrap;
+  flex: 1;
+}
+
+.collapseBtn {
+  width: 26px; height: 26px;
+  border: 1px solid #E2E8F0;
+  background: transparent;
+  color: #64748B;
+  display: flex; align-items: center; justify-content: center;
+  cursor: pointer;
+  transition: background .15s ease, color .15s ease;
+  flex-shrink: 0;
+}
+.collapseBtn:hover { background: #F8FAFC; color: #0F172A; }
+
+.userChip {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 16px;
+  border-bottom: 1px solid #E2E8F0;
+}
+
+.avatar {
+  width: 36px; height: 36px;
+  background: #2563EB;
+  color: white;
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Manrope', sans-serif;
+  font-weight: 700;
+  font-size: 13px;
+  flex-shrink: 0;
+}
+
+.avatarCollapsed {
+  width: 36px; height: 36px;
+  background: #2563EB;
+  color: white;
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Manrope', sans-serif;
+  font-weight: 700;
+  font-size: 13px;
+  margin: 14px auto;
+}
+
+.userName {
+  font-family: 'Manrope', sans-serif;
+  font-weight: 600;
+  font-size: 13px;
+  color: #0F172A;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.userRole {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #64748B;
+}
+
+.nav {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 12px 10px;
+  overflow-y: auto;
+}
+
+.navItem {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  color: #334155;
+  text-decoration: none;
+  font-family: 'Manrope', sans-serif;
+  font-size: 13.5px;
+  font-weight: 500;
+  transition: background .15s ease, color .15s ease;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.navItem:hover { background: #F8FAFC; color: #0F172A; }
+.active { background: #EFF6FF !important; color: #2563EB !important; }
+.active .navIcon { color: #2563EB; }
+
+.navIcon { flex-shrink: 0; }
+.navLabel { white-space: nowrap; }
+
+.footer { padding: 10px; border-top: 1px solid #E2E8F0; }
+
+.logoutBtn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding: 9px 12px;
+  border: none;
+  background: transparent;
+  color: #64748B;
+  font-family: 'Manrope', sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  white-space: nowrap;
+  overflow: hidden;
+  transition: background .15s ease, color .15s ease;
+}
+.logoutBtn:hover { background: #FEF2F2; color: #DC2626; }
+
+@media (max-width: 768px) {
+  .sidebar { position: fixed; left: 0; top: 0; z-index: 100; }
+}
