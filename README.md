@@ -22,7 +22,7 @@ pip install -r requirements.txt
 python app.py
 ```
 
-**Note:** Make sure to configure your API keys in `backend/.env`:
+**Note:** Copy `.env.example` to `backend/.env` and configure your API keys:
 - `GEMINI_API_KEY` - Google Gemini API key
 - `ELEVENLABS_API_KEY` - ElevenLabs API key
 

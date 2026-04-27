@@ -49,6 +49,7 @@ secrets/
 
 # IDE
 .idea/
+.claude/
 *.swp
 *.swo
 *~
